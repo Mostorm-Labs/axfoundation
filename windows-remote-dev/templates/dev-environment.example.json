@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": 1,
+  "device": "DEVICE-NAME",
+  "root": "C:\\Dev",
+  "toolVersion": "0.1.0",
+  "local": {
+    "diskGiB": { "warn": 30, "evaluate": 15, "defer": 5 },
+    "minimumVersions": {},
+    "toolPaths": {},
+    "cachePaths": []
+  }
+}

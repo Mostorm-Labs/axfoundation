@@ -55,3 +55,8 @@ AX Foundation 用于定义公司各软件产品共同遵循的工程规范、公
 ## 仓库定位
 
 本仓库首先沉淀标准和契约。只有在相关契约完成评审，并至少在一个真实产品中得到验证后，才逐步增加可复用代码、CI 模板、Schema 和工具。本仓库当前不是一个已经实现的通用运行时 SDK。
+# axfoundation
+Software Foundation
+
+- [Windows 大屏远程开发工具](windows-remote-dev/README.md)
+- [Windows 实机验证记录](windows-remote-dev/VALIDATION.md)
